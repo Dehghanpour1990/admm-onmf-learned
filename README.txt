@@ -15,3 +15,4 @@ Python 3.10+. Install dependencies with:
 
 ```bash
 pip install -r requirements.txt
+python paper_benchmarksv4.py
