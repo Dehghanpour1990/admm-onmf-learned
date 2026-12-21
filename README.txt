@@ -1,7 +1,6 @@
-# Modular ADMM with Learned Global Policies for ONMF
+# LEARNING-AUGMENTED ADMM FOR ORTHOGONAL NMF
 
-Code and experiments for the paper *"Modular ADMM with Learned Global Policies
-for Orthogonal Nonnegative Matrix Factorization"*.
+Code and experiments for the paper *"A Learning-Augmented ADMM Framework for Orthogonal Nonnegative Matrix Factorization"*.
 
 ## Authors
 
